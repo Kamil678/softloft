@@ -31,7 +31,7 @@
             />
           </div>
           <div class="flex flex-col items-center gap-6 text-center sm:col-span-3 sm:items-start sm:text-left">
-            <ReviewsSummary :reviews="reviews" />
+            <ReviewsSummary :rating="reviewsData.googleRating" :count="reviewsData.googleCount" />
             <div class="flex items-center gap-2 text-xs font-medium tracking-wide text-text-muted uppercase">
               <IconBrandGoogle :size="16" stroke-width="1.8" class="text-accent" aria-hidden="true" />
               <span>Opinie zweryfikowane przez Google</span>
@@ -96,7 +96,7 @@ import reviewsData from "~/data/reviews.json";
 import ReviewCard from "./ReviewCard.vue";
 import ReviewsSummary from "./ReviewsSummary.vue";
 
-const reviews = reviewsData;
+const reviews = reviewsData.items;
 const featured = computed(() => reviews[0]!);
 const rest = computed(() => reviews.slice(1));
 

@@ -12,7 +12,7 @@
           aria-hidden="true"
         />
       </span>
-      <p class="mt-1 text-xs text-text-muted sm:text-sm">na podstawie {{ reviews.length }} opinii</p>
+      <p class="mt-1 text-xs text-text-muted sm:text-sm">na podstawie {{ count }} opinii w Google</p>
     </div>
   </div>
 </template>
@@ -20,13 +20,8 @@
 <script setup lang="ts">
 import { IconStar, IconStarFilled } from "@tabler/icons-vue";
 
-const props = defineProps<{ reviews: { rating: number }[] }>();
+const props = defineProps<{ rating: number; count: number }>();
 
-const rawAverage = computed(() => {
-  if (!props.reviews.length) return 0;
-  return props.reviews.reduce((sum, review) => sum + review.rating, 0) / props.reviews.length;
-});
-
-const average = computed(() => rawAverage.value.toFixed(1));
-const filledStars = computed(() => Math.round(rawAverage.value));
+const average = computed(() => props.rating.toFixed(1).replace(".", ","));
+const filledStars = computed(() => Math.round(props.rating));
 </script>

@@ -13,8 +13,8 @@ import ReviewsSection from "~/components/reviews/ReviewsSection.vue";
 import AppButton from "~/components/ui/AppButton.vue";
 import SectionHeading from "~/components/ui/SectionHeading.vue";
 
-// Opinie tymczasowo ukryte - ustawić na true (i odkomentować linki w AppHeader/AppFooter), żeby przywrócić
-const reviewsEnabled = false;
+// Żeby ukryć opinie: false + zakomentować linki w AppHeader/AppFooter
+const reviewsEnabled = true;
 
 useHead({
   title: "Opinie - Soft Loft",
