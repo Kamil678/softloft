@@ -1,5 +1,11 @@
 [
   {
+    "name": "Medicover Sport",
+    "role": "Honorujemy karty sportowe",
+    "url": "https://www.medicoversport.pl/",
+    "logo": "/images/partners/logo-medicover-sport-pion.png"
+  },
+  {
     "name": "FLOW BODY",
     "role": "Reformery i wyposażenie studia Pilates",
     "url": "https://flowbody.pl/",
@@ -16,11 +22,5 @@
     "role": "Przewodniczka po Krakowie",
     "url": "https://www.facebook.com/ewazkrk",
     "logo": "/images/partners/logo-ewa.png"
-  },
-  {
-    "name": "Medicover Sport",
-    "role": "Honorujemy karty sportowe",
-    "url": "https://www.medicoversport.pl/",
-    "logo": "/images/partners/logo-medicover-sport-pion.png"
   }
 ]
