@@ -1,32 +1,47 @@
 {
-  "_comment": "Podmienić na prawdziwe opinie z Google (max 5). googleRating i googleCount przepisać z profilu Google.",
-  "googleRating": 5.0,
-  "googleCount": 5,
+  "_comment": "Prawdziwe opinie z Google (pierwsza = wyróżniona, reszta w karuzeli). googleRating i googleCount przepisać z profilu Google.",
+  "googleRating": 4.9,
+  "googleCount": 36,
   "items": [
     {
-      "name": "Katarzyna M.",
+      "name": "Mateusz",
       "rating": 5,
-      "text": "Miejsce zupełnie inne niż typowa siłownia: loftowe wnętrze, spokój i pełen profesjonalizm. Kameralna grupa robi ogromną różnicę, instruktorka widzi każdy detal ruchu."
+      "text": "Super trening! Na co dzień trenuję na siłowni, więc Pilates był dla mnie czymś zupełnie nowym. Mega pozytywne zaskoczenie, świetna atmosfera i trening, po którym naprawdę czuć, że się pracowało. Na pewno wrócę! 💪"
     },
     {
-      "name": "Aleksandra W.",
+      "name": "Martyna",
       "rating": 5,
-      "text": "Reformer pilates u Joanny to zupełnie inny poziom. Czuć, że każdy trening jest dopięty na ostatni guzik, a sama przestrzeń działa relaksująco jeszcze przed zajęciami."
+      "text": "Wyjątkowe miejsce, atmosfera nie do przebicia! Chyba najfajniejszy jest luz - nikt nikogo nie ocenia, nie trzeba od razu przychodzić w najnowszym secie do pilatesu, wystarczy zwykła koszulka :) Takiego miejsca brakowało w tym regionie Krakowa! 🥰"
     },
     {
-      "name": "Marta K.",
-      "rating": 4,
-      "text": "Bardzo kameralnie i przyjemnie, świetna atmosfera od progu. Jedyny minus to niewiele terminów popołudniami, warto się dopchać z zapisem."
+      "name": "Adrianna",
+      "rating": 5,
+      "text": "Serdecznie polecam to studio soft loft! Trening jest naprawdę świetny - ćwiczenia są indywidualnie dopasowane do umiejętności, możliwości i potrzeb klienta, dzięki czemu nawet osoba początkująca może czuć się komfortowo i bezpiecznie. Ogromny plus za świetną trenerkę - wszystko dokładnie tłumaczy, zwraca uwagę na technikę i potrafi odpowiednio poprowadzić trening. Wspaniała jest również właścicielka, która już na miejscu wszystko dokładnie wyjaśni, pokaże i chętnie pomoże w każdej kwestii. Od samego początku czuć bardzo miłą, przyjazną atmosferę i indywidualne podejście do klienta. Zdecydowanie polecam każdemu, kto chce rozpocząć przygodę z Pilatesem na reformerach!"
     },
     {
-      "name": "Ewa S.",
+      "name": "Damian",
       "rating": 5,
-      "text": "Wracam po każdym treningu z lepszą postawą i mniejszym bólem pleców. Instruktorka tłumaczy każdy ruch bardzo precyzyjnie, widać ogromne doświadczenie."
+      "text": "Świetne miejsce na mapie Krakowa! Poszedłem na zajęcia z ciekawości i od razu przekonałem się, że pilates na reformerach to nie tylko rozciąganie, ale naprawdę konkretny wycisk i porządny trening całego ciała. Studio ma bardzo estetyczne, loftowe wnętrze, a kameralna atmosfera sprawia, że od progu można poczuć się swobodnie. Profesjonalne podejście, świetna energia i nowoczesny sprzęt. Na pewno wrócę po kolejną dawkę zakwasów – zdecydowanie polecam, również facetom!"
     },
     {
-      "name": "Natalia P.",
+      "name": "Dominika",
       "rating": 5,
-      "text": "Pierwszy raz na reformerze i totalnie się zakochałam. Kameralna grupa sprawia, że nie ma miejsca na wstyd czy pośpiech, każdy jest zaopiekowany."
+      "text": "Fantastyczne miejsce z niesamowitą energią! Niezależnie czy jesteś początkujący czy zaawansowany - wybór zajęć jest tak obszerny, że każdy wyjdzie zadowolony! Polecam całym sercem zajęcia!"
+    },
+    {
+      "name": "Barbara",
+      "rating": 5,
+      "text": "Wspaniałe miejsce, stworzone przez świetną osobę. Bardzo czysto i klimatycznie. Trenerzy z dużą wiedzą przez co treningi sa bardzo ciekawe i zakwasy murowane. Baaardzo polecam to miejsce"
+    },
+    {
+      "name": "Ewa",
+      "rating": 5,
+      "text": "Zdrowy kręgosłup z Olą był rewelacyjny! Studio nowe i zadbane- dopieszczony każdy szczegół! ❤️❤️❤️"
+    },
+    {
+      "name": "Beata",
+      "rating": 5,
+      "text": "Byłam, widziałam, poćwiczyłam,a teraz oceniam . Kameralne studio, bardzo estetycznie zaaranzowane. Czysto,schludnie. Trenerka miła,sympatyczna,uśmiechnięta, pomocna . Najpierw przeprowadziła wywiad , potem wszystko klarownie tłumaczyła i pokazywała. Same cwiczenia- znam pilates na macie a teraz na reformerach. Bez porówniania. Tu masz dwa w jednym PILATES I SIŁOWNIĘ 🙂 pod okiem trenera/ki , w ciszy i spokoju. Także cena warta tych zajęć !!!"
     }
   ]
 }

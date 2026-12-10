@@ -161,12 +161,12 @@
   "reviews": {
     "eyebrow": "Opinie",
     "title": "Co mówią nasi klienci",
-    "subtitle": "Opinie klientek, które już poczuły różnicę Soft Loft.",
+    "subtitle": "Opinie osób, które już poczuły różnicę Soft Loft.",
     "empty": "Studio otwiera się w 2026 roku, pierwsze opinie pojawią się tutaj wkrótce po starcie zajęć.",
     "emptyCta": "Zarezerwuj pierwszy trening",
     "railAriaLabel": "Pozostałe opinie klientów",
     "moreCta": "Zobacz wszystkie lub wystaw opinię w Google",
-    "comingSoon": "Opinie naszych klientek pojawią się tutaj już wkrótce.",
+    "comingSoon": "Opinie naszych klientów pojawią się tutaj już wkrótce.",
     "comingSoonCta": "Wróć na stronę główną"
   },
   "partners": {
