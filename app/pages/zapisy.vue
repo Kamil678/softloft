@@ -10,6 +10,10 @@
       />
     </section>
 
+    <div class="mx-auto max-w-7xl px-4 pb-6 sm:px-6">
+      <MedicoverBar compact />
+    </div>
+
     <section id="cennik" class="mx-auto max-w-7xl scroll-mt-24 px-4 pb-16 sm:px-6">
       <div class="rounded-2xl border border-accent/30 bg-surface p-4 shadow-sm sm:p-6">
         <ClientOnly>
@@ -44,6 +48,7 @@
 <script setup lang="ts">
 import { IconCalendarEvent, IconDownload } from "@tabler/icons-vue";
 import AppButton from "~/components/ui/AppButton.vue";
+import MedicoverBar from "~/components/ui/MedicoverBar.vue";
 import SectionHeading from "~/components/ui/SectionHeading.vue";
 
 const imageConsentUrl = useRuntimeConfig().public.imageConsent as string;

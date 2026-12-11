@@ -12,6 +12,10 @@
 
     <ClassesSection />
 
+    <section class="mx-auto max-w-7xl px-4 mb-16 md:px-6 md:mb-24">
+      <MedicoverBar />
+    </section>
+
     <section id="faq" class="scroll-mt-24 bg-surface px-4 py-16 sm:px-6 sm:py-24">
       <SectionHeading
         :eyebrow="$t('offer.faqSection.eyebrow')"
@@ -40,11 +44,12 @@
 import ClassesSection from "~/components/offer/ClassesSection.vue";
 import FaqAccordion from "~/components/offer/FaqAccordion.vue";
 import FinalCta from "~/components/ui/FinalCta.vue";
+import MedicoverBar from "~/components/ui/MedicoverBar.vue";
 import SectionHeading from "~/components/ui/SectionHeading.vue";
 import faqData from "~/data/faq.json";
 
 useHead({
   title: "Oferta - Soft Loft",
-  meta: [{ name: "description", content: "Zajęcia grupowe, duo i priv na reformerach w studiu Soft Loft w Krakowie." }],
+  meta: [{ name: "description", content: "Treningi grupowe na reformerach, trening na macie, duo i priv w studiu Soft Loft w Krakowie. Honorujemy karty Medicover Sport." }],
 });
 </script>

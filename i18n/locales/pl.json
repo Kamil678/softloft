@@ -121,7 +121,7 @@
   },
   "offer": {
     "eyebrow": "Oferta",
-    "title": "Zajęcia",
+    "title": "Treningi",
     "subtitle": "Kameralne sesje na reformerach, dopasowane do Twojego poziomu i tempa.",
     "classesSection": {
       "detailsCta": "Szczegóły",
@@ -161,12 +161,12 @@
   "reviews": {
     "eyebrow": "Opinie",
     "title": "Co mówią nasi klienci",
-    "subtitle": "Opinie klientek, które już poczuły różnicę Soft Loft.",
+    "subtitle": "Opinie osób, które już poczuły różnicę Soft Loft.",
     "empty": "Studio otwiera się w 2026 roku, pierwsze opinie pojawią się tutaj wkrótce po starcie zajęć.",
     "emptyCta": "Zarezerwuj pierwszy trening",
     "railAriaLabel": "Pozostałe opinie klientów",
-    "moreCta": "Zobacz więcej opinii na Google",
-    "comingSoon": "Opinie naszych klientek pojawią się tutaj już wkrótce.",
+    "moreCta": "Zobacz wszystkie lub wystaw opinię w Google",
+    "comingSoon": "Opinie naszych klientów pojawią się tutaj już wkrótce.",
     "comingSoonCta": "Wróć na stronę główną"
   },
   "partners": {
@@ -200,5 +200,13 @@
     "socialText": "Zajrzyj do nas na Instagramie i Facebooku - nowości, zapowiedzi zajęć i kulisy studia.",
     "parkingTitle": "Parking i okolica",
     "parkingText": "Dla naszych klientów dostępny jest bezpłatny parking bezpośrednio przed budynkiem studia. W przypadku braku miejsc, polecamy skorzystanie z przestronnego parkingu przy pobliskich supermarketach (1 minuta spacerem)."
+  },
+  "medicover": {
+    "eyebrow": "Medicover Sport",
+    "title": "Akceptujemy karty Medicover Sport",
+    "text": "Masz pakiet Medicover Sport? Zarezerwuj trening w grafiku, a wejście zarejestrujesz kodem QR w aplikacji Medicover Sport.",
+    "cta": "Zarezerwuj trening",
+    "compactTitle": "Akceptujemy karty Medicover Sport.",
+    "compactText": "Zapisz się w grafiku poniżej, a wejście zarejestrujesz kodem QR w aplikacji."
   }
 }

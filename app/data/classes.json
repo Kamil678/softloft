@@ -1,7 +1,7 @@
 [
   {
     "slug": "grupowe",
-    "name": "Zajęcia grupowe",
+    "name": "Treningi grupowe",
     "image": "/images/studio/studio-group-room.jpg",
     "imagePosition": "center",
     "description": "Kameralne grupy do 10 osób, dopasowane do poziomu uczestniczek.",
@@ -9,7 +9,19 @@
     "details": "Zajęcia prowadzone są w spokojnym tempie, z naciskiem na technikę i bezpieczeństwo ruchu. Kameralna grupa oznacza, że instruktor widzi i koryguje każdy detal ruchu.",
     "level": "Dla początkujących i zaawansowanych, sprężyny reformera dobierane indywidualnie do kondycji i możliwości każdej osoby.",
     "forWho": "Dla każdego, kto lubi energię wspólnego treningu i wsparcie grupy.",
-    "includes": "60 minut zajęć, pełny dostęp do reformera i opiekę instruktora przez cały trening."
+    "includes": "50 minut zajęć, pełny dostęp do reformera i opiekę instruktora przez cały trening."
+  },
+  {
+    "slug": "mata",
+    "name": "Mata",
+    "image": "/images/training/mat-training.jpeg",
+    "imagePosition": "center 75%",
+    "description": "Trening na macie z akcesoriami, wzmacniający i uelastyczniający całe ciało.",
+    "billingLabel": "W cenie karnetu",
+    "details": "Kompleksowy trening wzmacniający i uelastyczniający całe ciało, wykonywany na macie z wykorzystaniem drobnych akcesoriów. Skupiony na mięśniach głębokich, prawidłowej postawie oraz świadomym oddechu.",
+    "level": "Dla początkujących i zaawansowanych, niezależnie od kondycji i możliwości.",
+    "forWho": "Idealny wybór, aby wzmocnić kręgosłup, poprawić mobilność i zbudować stabilną, sprawną sylwetkę – bez nadmiernego obciążania stawów.",
+    "includes": "50 minut zajęć, pełny dostęp do akcesoriów i opiekę instruktora."
   },
   {
     "slug": "duo",
@@ -17,11 +29,11 @@
     "image": "/images/training/duo-training.png",
     "imagePosition": "center 20%",
     "description": "Trening we dwoje, więcej uwagi instruktora, ten sam efekt.",
-    "billingLabel": "Wycena indywidualna",
+    "billingLabel": "Zgodnie z cennikiem",
     "details": "Idealne rozwiązanie, gdy zależy Wam na większej ilości wskazówek indywidualnych niż w grupie, ale wciąż chcecie trenować razem.",
     "level": "Dowolny poziom, program dopasowywany na bieżąco do możliwości obu osób.",
     "forWho": "Dla par, przyjaciółek lub bliskich, które wolą trenować w mniejszym gronie.",
-    "includes": "60 minut treningu tylko dla Was dwojga oraz pełną uwagę instruktora."
+    "includes": "50 minut treningu tylko dla Was dwojga oraz pełną uwagę instruktora."
   },
   {
     "slug": "priv",
@@ -29,10 +41,10 @@
     "image": "/images/training/individual-training.png",
     "imagePosition": "center",
     "description": "Trening indywidualny w pełni dopasowany do Twoich celów.",
-    "billingLabel": "Wycena indywidualna",
+    "billingLabel": "Zgodnie z cennikiem",
     "details": "Program ułożony pod Twoje potrzeby: czy to powrót do formy po przerwie, przygotowanie do wydarzenia, czy chęć maksymalnego skupienia na technice.",
     "level": "Dowolny poziom, także rekonwalescencja i przygotowanie sportowe.",
     "forWho": "Dla osób, które chcą maksimum uwagi instruktora i programu szytego na miarę.",
-    "includes": "60 minut treningu prowadzonego wyłącznie dla Ciebie, indywidualny plan i pełne wsparcie instruktora."
+    "includes": "50 minut treningu prowadzonego wyłącznie dla Ciebie, indywidualny plan i pełne wsparcie instruktora."
   }
 ]

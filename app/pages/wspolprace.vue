@@ -11,7 +11,7 @@
     </section>
 
     <section class="mx-auto max-w-7xl px-4 sm:px-6">
-      <div class="grid gap-5 sm:grid-cols-3">
+      <div class="grid gap-5 sm:grid-cols-2">
         <PartnerCard v-for="partner in partners" :key="partner.name" v-bind="partner" />
       </div>
     </section>

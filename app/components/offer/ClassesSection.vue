@@ -1,6 +1,6 @@
 <template>
   <section class="mx-auto max-w-7xl px-4 mb-10 md:px-6 md:mb-16">
-    <div class="mx-auto grid w-full max-w-md gap-6 md:max-w-none md:grid-cols-3">
+    <div class="mx-auto grid w-full max-w-md gap-6 sm:max-w-none sm:grid-cols-2 lg:grid-cols-4">
       <ClassCard
         v-for="item in classes"
         :key="item.slug"
